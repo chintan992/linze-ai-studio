@@ -1,0 +1,5 @@
+{
+  "name": "LinZe",
+  "description": "A Progressive Web App designed for anime enthusiasts to discover, track, and manage their favorite anime using the AniList API. Features include browsing, advanced search, personal list management via AniList authentication, and offline support.",
+  "requestFramePermissions": []
+}
